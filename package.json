@@ -1,0 +1,34 @@
+{
+  "name": "javis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c cyan,green \"npm:server:dev\" \"npm:client:dev\"",
+    "server:dev": "tsx watch server/index.ts",
+    "client:dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "start": "node dist-server/server/index.js",
+    "typecheck": "tsc -b --pretty",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "lucide-react": "^1.16.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.7.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.22.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.13"
+  }
+}

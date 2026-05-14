@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-server/
+.javis/
+.DS_Store
+*.log
+.env
